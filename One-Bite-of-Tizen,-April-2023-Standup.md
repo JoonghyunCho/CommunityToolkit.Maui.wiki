@@ -27,7 +27,11 @@
 
 <br /><br />
 ## You are \<!-- --> away from Tizen
-<img src="https://user-images.githubusercontent.com/14328614/230443811-812795d4-4ee2-4698-81b1-b6ef51934e93.png" width=800 />
+<img src="https://user-images.githubusercontent.com/14328614/230443811-812795d4-4ee2-4698-81b1-b6ef51934e93.png" width=800 /> <br/><br/>
+<img src="https://user-images.githubusercontent.com/14328614/230451052-19fc4346-2296-406c-93c2-c5bc3ec83136.png" width=600 /> <br/><br/>
+<img src="https://user-images.githubusercontent.com/14328614/124676887-538ef480-defa-11eb-9ed1-9b2e973757d1.gif" width=600 /> <br/><br/>
+<img src="https://github.com/JoonghyunCho/assets/blob/f92d182540b164ed6f42eae6fca73263d46eb463/screenshots/podcasts_mobile_tv.gif" width=600 /> <br/><br/>
+
 
 
 
