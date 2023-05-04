@@ -89,4 +89,5 @@ https://github.com/Samsung/Tizen.NET/tree/main/workload/scripts
 
 ## Next Up
 How to set the TV to developer mode
+
 https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html
