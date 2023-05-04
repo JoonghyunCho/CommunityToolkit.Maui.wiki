@@ -13,7 +13,7 @@
 
 ## You need 3 things in your hands
 - Visual Studio 2022
-- Visual Studio Tools for Tizen
+- **Visual Studio Tools for Tizen**
 - Tizen SDK
 
 ## Installing Visual Studio Tools for Tizen
