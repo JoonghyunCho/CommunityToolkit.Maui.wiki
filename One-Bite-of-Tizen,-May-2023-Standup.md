@@ -12,6 +12,8 @@
 
 
 ## You need 3 things in your hands
+<img width="460" alt="image" src="https://user-images.githubusercontent.com/14328614/236269800-6fa40c44-dd53-4c5c-b22b-e96e946483b4.png">
+
 - Visual Studio 2022
 - **Visual Studio Tools for Tizen**
 - Tizen SDK
