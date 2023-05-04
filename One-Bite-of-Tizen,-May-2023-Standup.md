@@ -1,11 +1,11 @@
 
 ## How to start Tizen <img src="https://user-images.githubusercontent.com/14328614/230441502-eeae6df0-ac32-4f8d-b1f1-30a2270880bb.png" width=30 />
 
-- [Samsung Developers](https://developer.samsung.com/tizen/get-started/installation.html)
+- [Samsung Developers](https://developer.samsung.com/tizen/get-started/installation.html) https://developer.samsung.com/tizen
 
   <img src="https://user-images.githubusercontent.com/14328614/236115996-5abd3d38-05fe-4c0c-a391-5bcf754fdf4f.png" width="800" />
 
-- [Tizen .NET Github](https://github.com/Samsung/Tizen.NET/wiki)
+- [Tizen .NET Github](https://github.com/Samsung/Tizen.NET/wiki) github.com/Samsung/Tizen.NET/
 
   ![image](https://user-images.githubusercontent.com/14328614/236115790-ffb0d46b-17bc-4950-aebd-450da8b3395b.png)
 
