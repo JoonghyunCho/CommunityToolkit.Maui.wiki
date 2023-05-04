@@ -89,6 +89,8 @@ https://github.com/Samsung/Tizen.NET/tree/main/workload/scripts
 ~$ .\workload-install.ps1
 ```
 
+Tizen Baseline SDK: http://download.tizen.org/sdk/Installer/Latest/
+
 ## Next Up
 How to set the TV to developer mode
 
