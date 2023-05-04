@@ -77,4 +77,12 @@ Installing TV emulator is provided under the **Extension SDK** tab.
 
   <img src ="https://d3unf4s5rp9dfh.cloudfront.net/Tizen_doc/Installation_Figure10.png" class="image-size-2" width="400">
 
-## For the Script Lovers
+## For the CLI Lovers
+
+Tizen Workload is at:
+https://github.com/Samsung/Tizen.NET/tree/main/workload/scripts
+
+```
+~$ Invoke-WebRequest 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' -OutFile 'workload-install.ps1'
+~$ .\workload-install.ps1
+```
