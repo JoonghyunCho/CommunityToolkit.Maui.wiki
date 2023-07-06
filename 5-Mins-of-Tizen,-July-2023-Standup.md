@@ -1,10 +1,14 @@
 # Where to launch the MAUI app
 
 ## Emulators
-### Mobile
 ### TV
+<img src="https://user-images.githubusercontent.com/14328614/124676887-538ef480-defa-11eb-9ed1-9b2e973757d1.gif" width="600" />
+
+### Mobile
+<img src="https://user-images.githubusercontent.com/1029134/154897812-07a74b09-dd0b-4d7c-9518-0869a693b2a8.gif" width="600" />
+
 ### IoT
-  Coming soon...
+  Coming soon on Tizen 8.0!
 
 ## Devices
 ### TV
@@ -22,3 +26,12 @@ How to set the TV to developer mode: [detailed guide](https://developer.samsung.
     - Enter the name and IP address for the TV.
     - Toggle the Connection switch to "ON".
 
+### Praying for the TV on the Remote Test Lab
+<img width="800" src="https://github.com/JoonghyunCho/CommunityToolkit.Maui/assets/14328614/0239e872-74ab-438f-a29f-10206911eca2">
+
+
+## APIs
+- [.NET MAUI](https://github.com/CommunityToolkit/Maui)
+- [.NET MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui)
+- [.NET MAUI Markup Community Toolkit](https://github.com/CommunityToolkit/Maui.Markup/)
+- [TizenFX](https://github.com/samsung/TizenFX)
