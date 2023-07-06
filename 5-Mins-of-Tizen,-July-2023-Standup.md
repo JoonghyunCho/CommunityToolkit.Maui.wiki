@@ -1,4 +1,4 @@
-# Where to launch the MAUI app
+# Where to launch the MAUI Tizen app
 
 ## Emulators
 ### TV
