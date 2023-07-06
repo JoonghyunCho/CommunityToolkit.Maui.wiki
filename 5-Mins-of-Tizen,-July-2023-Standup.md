@@ -10,6 +10,8 @@
 ### IoT
   Coming soon on Tizen 8.0!
 
+   <img src="https://user-images.githubusercontent.com/14328614/230441222-0a55be73-8611-4762-989f-4645b2f97589.png" width=300 />
+
 ## Devices
 ### TV
 How to set the TV to developer mode: [detailed guide](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html)
