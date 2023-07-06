@@ -26,6 +26,9 @@ How to set the TV to developer mode: [detailed guide](https://developer.samsung.
     - Enter the name and IP address for the TV.
     - Toggle the Connection switch to "ON".
 
+![2-tv-snackbar](https://github.com/JoonghyunCho/CommunityToolkit.Maui/assets/14328614/1ea47bb4-717f-438b-b5b1-947b55245a6d)
+![12-mobile-drawingView](https://github.com/JoonghyunCho/CommunityToolkit.Maui/assets/14328614/a2f6a3fb-ec77-4894-96e9-97cd9812f75f)
+
 
 ![](https://developer.samsung.com/media/3649/tv_device_4.png)
 
