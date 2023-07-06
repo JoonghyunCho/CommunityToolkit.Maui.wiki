@@ -31,7 +31,9 @@ How to set the TV to developer mode: [detailed guide](https://developer.samsung.
 
 
 ## APIs
-- [.NET MAUI](https://github.com/CommunityToolkit/Maui)
-- [.NET MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui)
-- [.NET MAUI Markup Community Toolkit](https://github.com/CommunityToolkit/Maui.Markup/)
-- [TizenFX](https://github.com/samsung/TizenFX)
+- MAUI APIs
+    - [.NET MAUI](https://github.com/CommunityToolkit/Maui)
+    - [.NET MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui)
+    - [.NET MAUI Markup Community Toolkit](https://github.com/CommunityToolkit/Maui.Markup/)
+- Tizen APIs
+    - [TizenFX](https://github.com/samsung/TizenFX)
